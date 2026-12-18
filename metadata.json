@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Offline-first personal Android voice assistant with wake phrase detection, English and Amharic support, app launching, device controls, and confirmed calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="app_subtitle">Personal Voice Assistant</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">JARVIS Voice Listening</string>
+    <string name="notification_channel_description">Shows when JARVIS is actively listening for the wake phrase in the background.</string>
+    <string name="notification_title">JARVIS is active</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_sleep">Sleep</string>
+    <string name="notification_action_wake">Wake</string>
+
+    <!-- Navigation -->
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status labels -->
+    <string name="status_initializing">Initializing...</string>
+    <string name="status_listening">Listening...</string>
+    <string name="status_wake_detected">Wake word detected...</string>
+    <string name="status_awaiting_command">Listening for command...</string>
+    <string name="status_processing">Processing command...</string>
+    <string name="status_awaiting_confirmation">Waiting for confirmation...</string>
+    <string name="status_speaking">Speaking...</string>
+    <string name="status_sleeping">Sleeping...</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_error">Microphone unavailable</string>
+
+    <!-- Main controls -->
+    <string name="action_start_listening">Start Listening</string>
+    <string name="action_stop_listening">Stop Listening</string>
+    <string name="action_sleep">Sleep</string>
+    <string name="action_wake">Wake</string>
+    <string name="action_type_command">Type Command</string>
+    <string name="action_confirm_call">Confirm Call</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_test_voice">Test Voice</string>
+    <string name="action_send">Send</string>
+
+    <!-- Section titles -->
+    <string name="recent_commands">Recent Commands</string>
+    <string name="view_all">View All</string>
+    <string name="no_commands_yet">No commands recorded yet</string>
+    <string name="no_commands_tip">Say \"Hey Jarvis\" followed by a command, or tap the command button to try one right now.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_jarvis_orb">JARVIS animated voice assistant orb</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_delete_item">Delete history item</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="cd_send_command">Send typed command</string>
+</resources>
